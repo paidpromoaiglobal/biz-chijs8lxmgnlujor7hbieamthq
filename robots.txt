@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biz-chijs8lxmgnlujor7hbieamthq.vercel.app/sitemap.xml
